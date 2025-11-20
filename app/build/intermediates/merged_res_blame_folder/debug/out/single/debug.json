@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.foss.batterysaver.app-merged_res-20:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.foss.batterysaver.app-main-22:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.foss.batterysaver.app-merged_res-20:/layout_activity_main.xml.flat",
+        "source": "com.foss.batterysaver.app-main-22:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.foss.batterysaver.app-merged_res-20:/drawable-v26_ic_launcher.xml.flat",
+        "source": "com.foss.batterysaver.app-main-22:/drawable-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.foss.batterysaver.app-merged_res-20:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.foss.batterysaver.app-main-22:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.foss.batterysaver.app-merged_res-20:/drawable_ic_launcher.xml.flat",
+        "source": "com.foss.batterysaver.app-main-22:/drawable/ic_launcher.xml"
+    }
+]

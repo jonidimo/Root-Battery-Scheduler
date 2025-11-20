@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color icon_background
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_launcher
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id lblEnd
+id lblStart
+id swAirplane
+id swEnable
+id swWifi
+id tvEndTime
+id tvHeader
+id tvStartTime
+id tvStatus
+layout activity_main
+string app_name
