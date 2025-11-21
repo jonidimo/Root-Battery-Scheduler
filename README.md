@@ -6,6 +6,9 @@ It serves as a minimalist, zero-overhead replacement for heavy automation apps l
 
 ## Features
 
+<img width="1600" height="2560" alt="Screenshot_20251120-030501_Root_Battery_Scheduler" src="https://github.com/user-attachments/assets/4f298ec4-ec7d-4c0e-9f47-fd425159bc41" />
+
+
 *   **System Power Mode Control**: Forces Android's Battery Saver mode using root commands (`cmd power set-mode`).
 *   **Connectivity Control**: Automatically toggles **Airplane Mode** and **Wi-Fi** to cut radio drain completely.
 *   **Zero Background Drain**: Uses Android's native `AlarmManager` to trigger events. No background services or wake locks are running while idle.
@@ -14,7 +17,7 @@ It serves as a minimalist, zero-overhead replacement for heavy automation apps l
 
 ## Installation
 
-1.  Download the `app-debug.apk`.
+1.  Download the `RootBatteryScheduler_v1.0.apk`.
 2.  Install it on your rooted Android device.
 3.  Open **Root Battery Scheduler** and grant **Root Permissions** when prompted by Magisk/SuperSU.
 4.  Configure your schedule and enable the toggles you need.
